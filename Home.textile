@@ -1,0 +1,54 @@
+
+<html>
+
+	<header>
+		<h1>VirusScanR Wiki</h1>
+	</header>
+
+	<nav>
+		<ul>
+			<li><a href="#installation">Installation</a></li>
+			<li><a href="#usage">Usage</a></li>
+			<li><a href="#customization">Customization</a></li>
+			<li><a href="#contributing">Contributing</a></li>
+			<li><a href="#license">License</a></li>
+		</ul>
+	</nav>
+
+	<main>
+		<section id="installation">
+			<h2>Installation</h2>
+			<p>To use VirusScanR, you will need to have R installed on your machine. You can download the latest version of R from the official R website.</p>
+			<p>You will also need to sign up for a VirusTotal API key, which you can obtain for free from their website. Once you have your API key, you can use it to authenticate your requests to the VirusTotal API.</p>
+			<p>To install the necessary packages, you can run the following command in R:</p>
+			<code>install.packages(c("httr", "jsonlite", "virustotal"))</code>
+		</section>
+
+		<section id="usage">
+			<h2>Usage</h2>
+			<p>To use VirusScanR, you can clone the Github repository and run the virus_scan.R script. The <code>virusscan.r</code> script includes a simple user interface that prompts you to select the type of entity you want to analyze (file, URL, or IP address), and enter the corresponding entity information. Once you have entered the information, the script calls the appropriate function to retrieve the entity report from the VirusTotal API.</p>
+			<p>The report includes information about any potential threats found, including the presence of malware or other security risks. You can use this information to take appropriate action to mitigate the threat.</p>
+		</section>
+
+		<section id="customization">
+			<h2>Customization</h2>
+			<p>VirusScanR is designed to be customizable for specific user or organization needs. You can modify the <code>virusscan.r</code> script to include additional functionality, or create your own functions to perform custom analysis.</p>
+		</section>
+
+		<section id="contributing">
+			<h2>Contributing</h2>
+			<p>We welcome contributions from the community! If you have an idea for a feature or have identified a bug, please open an issue on our Github repository.</p>
+		</section>
+
+		<section id="license">
+			<h2>License</h2>
+			<p>VirusScanR is licensed under the GNU General Public License, which includes a strong copyleft provision. This license requires that anyone who distributes your code or any derivative work of your code must make the source code available under the same license terms.</p>
+		</section>
+	</main>
+
+	<footer>
+		<p>For more information, contact us at "whoami_anoint@bugcrowdninja.com":mailto:whoami_anoint@bugcrowdninja.com.</p>
+	</footer>
+
+</body>
+</html>
